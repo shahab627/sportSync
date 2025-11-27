@@ -56,6 +56,8 @@ npm run ios
 
 # OR using Yarn
 yarn ios
+
+npx react-native run-android
 ```
 
 If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
